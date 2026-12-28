@@ -3,8 +3,8 @@ Contributors: smp7, wp.insider
 Donate link: https://simple-membership-plugin.com/
 Tags: users, membership, custom, message, protection-message,
 Requires at least: 6.0
-Tested up to: 7.1
-Stable tag: 2.6
+Tested up to: 7.2
+Stable tag: 2.7
 License: GPLv2 or later
 
 Simple Membership Addon to customize various content protection messages.
@@ -33,6 +33,9 @@ None
 None
 
 == Changelog ==
+
+= 2.7 =
+- Fixed a typo in the documentation heading of the settings page.
 
 = 2.6 =
 - Added new settings to allow customization of some of the partial protection addon's output.

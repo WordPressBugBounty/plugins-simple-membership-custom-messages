@@ -27,7 +27,7 @@ class SwpmCustomMessageSettings {
     private function tab_1() {
         register_setting('swpm-custom-message-tab-1', 'swpm-custom-message-settings', array(&$this, 'sanitize_tab_1'));
 
-        add_settings_section('swpm-documentation', __('Plugin fsdafsaDocumentation','simple-membership'), array(&$this, 'swpm_documentation_callback'), 'swpm-custom-message-settings');
+        add_settings_section('swpm-documentation', __('Plugin Documentation','simple-membership'), array(&$this, 'swpm_documentation_callback'), 'swpm-custom-message-settings');
 
         add_settings_section('pages-settings', __('Custom Message Settings','simple-membership'), array(&$this, 'swpm_cm_general_settings_callback'), 'swpm-custom-message-settings');
 
